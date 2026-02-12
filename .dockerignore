@@ -1,0 +1,64 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+
+# Jupyter notebooks (not needed in container)
+*.ipynb
+
+# Development and IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build outputs
+build/
+dist/
+out/
+
+# Test files and directories
+test/
+tests/
+
+# Debug and log files
+*.log
+debug/
+
+# Version control
+.git/
+.gitignore
+.svn/
+.hg/
+
+# Environment and secrets
+.env*
+*.env
+*.pem
+*.key
+*.crt
+
+# Local and temp files
+.local/
+local/
+tmp/
+temp/
+*.tmp
+
+# Documentation and markdown
+README*
+*.md
+docs/
+
+# Docker files (not needed in build context)
+Dockerfile*
+docker-compose*
+
+# Project-specific: skip data and authorized keys outside app
+/data/
+/authorized_key*.json
+
+# Skip empty directories
+RAG_docs/

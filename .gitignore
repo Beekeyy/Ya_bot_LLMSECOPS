@@ -1,0 +1,8 @@
+__pycache__/
+vectorstore_faiss/
+data/
+loggs/
+rag_cache/
+vectorstore_faiss/
+.env
+authorized_key.json

@@ -1,0 +1,4 @@
+fastapi==0.117.1
+logging==0.4.9.6
+boto3==1.40.32
+python-dotenv==0.9.9

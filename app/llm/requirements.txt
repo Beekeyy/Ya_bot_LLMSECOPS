@@ -1,0 +1,6 @@
+fastapi==0.117.1
+logging==0.4.9.6
+jwt==1.4.0
+PyJWT==2.10.1
+requests==2.32.5
+python-dotenv==0.9.9

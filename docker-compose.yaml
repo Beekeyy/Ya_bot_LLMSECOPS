@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  app:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    volumes:
+      - ./vectorstore_faiss:/app/vectorstore_faiss
+      - ./RAG_docs:/app/RAG_docs
+    restart: unless-stopped
+    # Уберите привилегии
+    user: "1000:1000"
+
+
+
+# services:
+  # python-app:
+    # build:
+      # context: ./app
+      # dockerfile: ../appDockerfile
+    # restart: unless-stopped
+    # init: true
+    # env_file: ./.env  # Uncomment if .env file exists in project root
+    # If your app requires external services (e.g., database, cache), add them below
+    # and configure 'depends_on' and networking as needed
+    # Example:
+    # depends_on:
+    #   - postgres
+    # networks:
+    #   - appnet
+    # ports:
+    #   - "8000:8000"  # Uncomment and adjust if your app exposes a port
+
+# networks:
+#   appnet:
+#     driver: bridge
+
+# No external services detected from the provided context. If your app needs a database or cache, add it here.
+# No volumes section included, as there are no persistent data requirements detected.
