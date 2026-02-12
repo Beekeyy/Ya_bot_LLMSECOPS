@@ -5,9 +5,6 @@
 Целевой конвейер обработки сообщения:
 **Moderation → Retrieval (RAG) → Generation (LLM) → Logging/Audit**.
 
-Схема архитектуры (при наличии файла):
-`data/service_structure.jpg`
-
 ---
 
 ## 2. Основные функции
